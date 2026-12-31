@@ -1,0 +1,40 @@
+#include "chicony.dtsi"
+
+/ {
+    kscan0: kscan0 {
+        compatible = "zmk,kscan-gpio-matrix";
+                wakeup-source;
+
+        col-gpios
+            = <&pro_micro 8 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 9 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 21 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 20 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 19 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 18 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 10 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 4 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 3 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 15 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 14 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 16 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            ;
+
+        row-gpios
+            = <&shifter0 4 GPIO_OPEN_SOURCE>
+            , <&shifter0 1 GPIO_OPEN_SOURCE>
+            , <&shifter0 6 GPIO_OPEN_SOURCE>
+            , <&shifter0 3 GPIO_OPEN_SOURCE>
+            , <&shifter0 0 GPIO_OPEN_SOURCE>
+            , <&shifter0 5 GPIO_OPEN_SOURCE>
+            , <&shifter0 7 GPIO_OPEN_SOURCE>
+            , <&shifter0 2 GPIO_OPEN_SOURCE>
+            ;
+    };
+};
+
+&physical_layout_chicony {
+    kscan = <&kscan0>;
+};
+
