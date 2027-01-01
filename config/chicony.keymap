@@ -8,18 +8,18 @@
         default_layer {
             display-name = "Base";
             bindings = <
-                &kp A &kp B &kp C &kp D &kp E &kp F &kp G &kp H &kp I &kp J &kp K &kp L &kp M &kp N &kp O
-                &kp P &kp Q &kp R &kp S &kp T &kp U &kp V &kp W &kp X &kp Y &kp Z &kp A &kp B &kp C
-                &kp D &kp E &kp F &kp G &kp H &kp I &kp J &kp K &kp L &kp M &kp N &kp O
-                &kp P &kp Q &kp R &kp S &kp T &kp U &kp V &kp W &kp X &kp Y &kp Z &kp A
-                &kp B &kp C &kp D &kp E &kp F &kp G &kp H &kp I &kp J &kp K &kp L &kp M &kp N &kp O &kp P &kp Q &kp R
-                &kp S &kp T &kp U &kp V &kp W &kp X &kp Y &kp Z &kp A &kp B &kp C
-                &kp D &kp E &kp F &kp G &kp H &kp I &kp J &kp K &kp L &kp M &kp N
-                &kp O &kp P &kp Q &kp R &kp S
-                &kp T
-                &kp U
-                &kp V
-                &kp W
+&kp A           &kp B  &kp C         &kp D  &kp E  &kp F  &kp G      &kp H  &kp I  &kp J  &kp K  &kp L  &kp M            &kp N  &kp O
+&kp P                  &kp Q         &kp W  &kp E  &kp T  &kp U      &kp V  &kp W  &kp X  &kp Y  &kp Z  &kp A            &kp B  &kp C
+&kp CAPS               &kp E         &kp F  &kp G  &kp H  &kp I      &kp J  &kp K  &kp L  &kp M  &kp N  &kp O
+&kp LEFT_SHIFT         &kp Q         &kp R  &kp S  &kp T  &kp U      &kp V  &kp W  &kp X  &kp Y  &kp Z  &kp RIGHT_SHIFT
+&kp LCTRL              &kp LEFT_ALT                       &kp SPACE                                     &kp RIGHT_ALT           &kp RCTRL  &kp ESC  &kp F1  &kp F5  &kp F9   &kp PRINTSCREEN  &kp INSERT   &kp DEL        &kp LEFT                 &kp KP_NUMLOCK   &kp KP_NUMBER_7  &kp KP_NUMBER_4  &kp KP_NUMBER_1
+                                                                                                                                                    &kp F2  &kp F6  &kp F10  &kp SCROLLLOCK   &kp HOME     &kp END        &kp DOWN                 &kp KP_DIVIDE    &kp KP_NUMBER_8  &kp KP_NUMBER_5  &kp KP_NUMBER_2
+                                                                                                                                                    &kp F3  &kp F7  &kp F11  &kp PAUSE_BREAK  &kp PAGE_UP  &kp PAGE_DOWN  &kp RIGHT                &kp KP_ASTERISK  &kp KP_NUMBER_9  &kp KP_NUMBER_6  &kp KP_NUMBER_3
+                                                                                                                                                    &kp F4  &kp F8  &kp F12                                                          &kp UP_ARROW                                                                      &kp KP_NUMBER_0
+                                                                                                                                                                                                                                                                                                                       &kp KP_DOT
+                                                                                                                                                                                                                                                                                                                       &kp KP_ENTER
+                                                                                                                                                                                                                                                                                                                       &kp KP_PLUS
+                                                                                                                                                                                                                                                                                                                       &kp KP_MINUS
             >;
         };
     };
